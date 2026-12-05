@@ -1,3 +1,8 @@
+---
+title: "MAE 4300 Final Essay"
+description: "Ethical Analysis of the Boeing 737 MAX"
+---
+
 Although the ideal ethical decision would have been for Boeing engineers to oppose the certification of the 737 MAX until the safety concerns surrounding the Maneuvering Characteristics Augmentation System (MCAS) were resolved, several practical constraints complicated this decision. One significant constraint was organizational pressure. Boeing faced competitive pressure to bring the 737 MAX to market while minimizing development costs and delays. Engineers who raised safety concerns may have faced resistance from management, particularly if addressing these concerns would have affected production schedules. Concerns about job security and professional advancement could have discouraged engineers from challenging decisions made by upper management.
 
 Another constraint was regulatory ambiguity. The delegation of certain certification responsibilities from the Federal Aviation Administration (FAA) to Boeing blurred the distinction between corporate and regulatory responsibilities. Engineers may have believed that satisfying existing regulatory requirements was sufficient to fulfill their professional obligations, even if additional safety measures were ethically necessary. Furthermore, engineers working on specific subsystems may not have fully understood the risks associated with the aircraft as an integrated system. Individual engineers may also have lacked the authority to influence certification decisions. While these constraints do not eliminate professional responsibility, they demonstrate how organizational, economic, and regulatory pressures can limit an engineer's ability to make ideal ethical decisions.
