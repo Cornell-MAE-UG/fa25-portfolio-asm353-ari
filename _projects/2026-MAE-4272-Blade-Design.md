@@ -21,9 +21,14 @@ The manufactured rotor was evaluated through controlled wind tunnel testing at f
 
 My contributions focused on the engineering design process, aerodynamic design justification, and evaluation of the final blade geometry. I contributed to the selection and justification of key design parameters, including airfoil geometry, blade length, chord distribution, and spanwise pitch. I also contributed to the technical documentation of the project, connecting our design decisions to fundamental aerodynamic principles and engineering constraints. Through this project, I gained practical experience in aerodynamic design, engineering trade-offs, design for additive manufacturing, and experimental validation. The experience reinforced the importance of integrating analytical modeling with physical testing and using experimental results to identify opportunities for future design improvements.
 
-
 ![Blade CAD Model]({{ site.baseurl }}/assets/images/blade.png)
 
-![Wind Tunnel Testing]({{ site.baseurl }}/assets/images/maxpower.png)
+*Figure 1: Final wind turbine blade geometry.*
 
-![Experimental Results]({{ site.baseurl }}/assets/images/powercurve.png)
+![Maximum Mechanical Power]({{ site.baseurl }}/assets/images/maxpower.png)
+
+*Figure 2: Maximum measured mechanical power at each wind speed.*
+
+![Experimental Power Curves]({{ site.baseurl }}/assets/images/powercurve.png)
+
+*Figure 3: Mechanical power versus rotational speed at different wind speeds.*
