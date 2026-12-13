@@ -29,6 +29,6 @@ My contributions focused on the engineering design process, aerodynamic design j
 
 *Figure 2: Maximum measured mechanical power at each wind speed.*
 
-![Experimental Power Curves]({{ site.baseurl }}/assets/images/powercurve.png)
+![Experimental Power Curves]({{ site.baseurl }}/assets/images/powercurves.png)
 
 *Figure 3: Mechanical power versus rotational speed at different wind speeds.*
