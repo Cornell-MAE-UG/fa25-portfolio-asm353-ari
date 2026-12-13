@@ -1,4 +1,3 @@
-
 ---
 title: "Wind Turbine Blade Design and Experimental Validation"
 layout: single
